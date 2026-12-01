@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yesirat Ganiyu – Data Analyst</title>
+<meta name="description" content="Portfolio of Yesirat Ganiyu, junior data analyst in Tauranga, New Zealand. Excel, Power BI, SQL and Python projects.">
+<style>
+  :root {
+    --bg: #faf8f5;
+    --card: #ffffff;
+    --ink: #1f2933;
+    --muted: #5f6b76;
+    --line: #e6e1da;
+    --accent: #0f766e;
+    --accent-soft: #e6f3f1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250,248,245,0.95);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+  nav .name { font-weight: 700; text-decoration: none; color: var(--ink); }
+  nav ul { list-style: none; display: flex; gap: 22px; }
+  nav ul a { text-decoration: none; color: var(--muted); font-size: 15px; }
+  nav ul a:hover { color: var(--accent); }
+
+  header { padding: 80px 0 60px; }
+  .tag {
+    display: inline-block; background: var(--accent-soft); color: var(--accent);
+    font-size: 14px; font-weight: 600; padding: 4px 12px; border-radius: 999px; margin-bottom: 18px;
+  }
+  h1 { font-size: 44px; line-height: 1.15; margin-bottom: 18px; letter-spacing: -0.5px; }
+  header p { color: var(--muted); max-width: 640px; margin-bottom: 14px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .btn {
+    display: inline-block; padding: 10px 20px; border-radius: 8px;
+    text-decoration: none; font-weight: 600; font-size: 15px;
+    border: 1px solid var(--accent);
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.secondary { background: transparent; color: var(--accent); }
+
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 28px; margin-bottom: 8px; }
+  .lead { color: var(--muted); margin-bottom: 30px; }
+
+  .projects { display: grid; gap: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 24px;
+  }
+  .card h3 { font-size: 20px; margin-bottom: 6px; }
+  .card p { color: var(--muted); margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .chip {
+    font-size: 13px; background: #f1efeb; color: var(--ink);
+    padding: 3px 10px; border-radius: 6px;
+  }
+  .status { font-size: 13px; color: #9a6700; background: #fff4d6; padding: 3px 10px; border-radius: 6px; }
+  .card .link { font-weight: 600; font-size: 15px; text-decoration: none; }
+  .card .link:hover { text-decoration: underline; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .skills .card h3 { font-size: 17px; margin-bottom: 4px; }
+  .level { font-size: 13px; color: var(--accent); font-weight: 600; margin-bottom: 8px; display: block; }
+  .skills .card p { margin-bottom: 0; font-size: 15px; }
+
+  .job { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .job:last-child { border-bottom: none; }
+  .job-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+  .job h3 { font-size: 18px; }
+  .job .when { color: var(--muted); font-size: 15px; }
+  .job .where { color: var(--muted); font-size: 15px; margin-bottom: 8px; }
+  .job ul { padding-left: 20px; color: var(--ink); }
+  .job li { margin-bottom: 4px; }
+
+  .contact-list { list-style: none; display: grid; gap: 12px; }
+  .contact-list li { font-size: 17px; }
+  .contact-list span { display: inline-block; width: 90px; color: var(--muted); }
+
+  footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    h1 { font-size: 34px; }
+    header { padding: 50px 0 40px; }
+    nav ul { gap: 14px; }
+    nav ul li.hide-sm { display: none; }
+    .contact-list span { display: block; width: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#top">Yesirat Ganiyu</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li class="hide-sm"><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+
+  <header>
+    <span class="tag">Tauranga, New Zealand</span>
+    <h1>Hi, I'm Yesirat. I work with data.</h1>
+    <p>I'm a junior data analyst. I use Excel, Power BI, SQL and Python to clean data, build dashboards and find answers to business questions.</p>
+    <p>I also teach. I'm a volunteer teacher at Tauranga Masjid, where I plan lessons, track student progress and grade exams. Before moving to New Zealand, I taught secondary school in Nigeria. Teaching has taught me to keep careful records and to explain things clearly to different people.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/yesirat-ganiyu/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn secondary" href="https://github.com/Yesiratganiyu" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="lead">Work I've done to practise and show my skills.</p>
+
+    <div class="projects">
+
+      <div class="card">
+        <h3>Data Professional Survey Analysis</h3>
+        <div class="chips"><span class="chip">Power BI</span><span class="chip">Data cleaning</span><span class="chip">Dashboard</span></div>
+        <p>An interactive Power BI dashboard looking at a survey of data professionals: their roles, salaries, job satisfaction and the tools they use. I started from a guided project and extended it with my own analysis.</p>
+        <a class="link" href="https://github.com/Yesiratganiyu/Data-Professional-Survey-Analysis" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="card">
+        <h3>Telecom Customer Churn Analysis</h3>
+        <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">matplotlib</span><span class="chip">Power BI</span></div>
+        <p>Looked at a telecom company's customer data to understand which customers leave and why. I did the analysis in a Jupyter notebook with pandas and matplotlib, then rebuilt it as a Power BI dashboard.</p>
+        <a class="link" href="https://github.com/Yesiratganiyu/Telecom-customer-churn-analysis" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="card">
+        <h3>Stock Market Analysis</h3>
+        <div class="chips"><span class="chip">Excel</span><span class="chip">Calculated columns</span><span class="chip">Charts</span></div>
+        <p>An Excel project comparing 10 tech and retail stocks. I added calculated columns to track how each stock performed and built charts to compare them.</p>
+      </div>
+
+      <div class="card">
+        <h3>Olist E-commerce Analysis</h3>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">MySQL</span><span class="status">In progress</span></div>
+        <p>Using SQL to explore a Brazilian e-commerce dataset with orders, customers, products and reviews. I'm working through questions on sales, delivery times and customer behaviour.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="lead">What I use and how comfortable I am with it.</p>
+    <div class="skills">
+      <div class="card">
+        <h3>Excel &amp; Google Sheets</h3>
+        <span class="level">Confident</span>
+        <p>Pivot tables, VLOOKUP, Power Query, charts, data entry and cleaning.</p>
+      </div>
+      <div class="card">
+        <h3>Power BI</h3>
+        <span class="level">Confident</span>
+        <p>Building dashboards, cleaning data in Power Query, presenting findings.</p>
+      </div>
+      <div class="card">
+        <h3>SQL</h3>
+        <span class="level">Entry level</span>
+        <p>Writing queries in MySQL to filter, join and summarise data.</p>
+      </div>
+      <div class="card">
+        <h3>Python</h3>
+        <span class="level">Beginner</span>
+        <p>pandas and matplotlib in Jupyter notebooks for exploring and charting data.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="lead">Where I've worked with data and with people.</p>
+
+    <div class="job">
+      <div class="job-top"><h3>Data Analyst Intern (remote)</h3><span class="when">2023</span></div>
+      <div class="where">Touch and Pay Nigeria Ltd</div>
+      <ul>
+        <li>Rebuilt a business dashboard that was then rolled out across the whole company.</li>
+        <li>Worked with Excel, Google Sheets and Power BI to prepare and report on data.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Virtual Internship – Data Analysis</h3><span class="when">2026</span></div>
+      <div class="where">Excelerate</div>
+      <ul>
+        <li>Worked on a team data analysis project and put together the team's final report.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Volunteer Teacher</h3><span class="when">2023 – now</span></div>
+      <div class="where">Tauranga Masjid · MMA Islamic Centre, Palmerston North</div>
+      <ul>
+        <li>Plan lessons, track student progress, set and grade exams, and meet with parents.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Secondary School Teacher</h3><span class="when">2018 – 2021</span></div>
+      <div class="where">Schools in Ibadan, Nigeria, including Abadina College, University of Ibadan</div>
+      <ul>
+        <li>Taught SS1–SS2 students, set and marked exams, and recorded results.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-top"><h3>Education</h3></div>
+      <ul>
+        <li>BSc Education Geography, University of Ibadan</li>
+        <li>Diploma in Economics and Geography</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="lead">I'm looking for data analyst and data entry roles in New Zealand. I'd be happy to hear from you.</p>
+    <ul class="contact-list">
+      <li><span>Email</span><a href="mailto:ganiyuyesirat@gmail.com">ganiyuyesirat@gmail.com</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/yesirat-ganiyu/" target="_blank" rel="noopener">linkedin.com/in/yesirat-ganiyu</a></li>
+      <li><span>GitHub</span><a href="https://github.com/Yesiratganiyu" target="_blank" rel="noopener">github.com/Yesiratganiyu</a></li>
+    </ul>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">© 2026 Yesirat Ganiyu · Tauranga, New Zealand</div>
+</footer>
+
+</body>
+</html>
